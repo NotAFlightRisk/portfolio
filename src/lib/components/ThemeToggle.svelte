@@ -28,7 +28,9 @@
     const next = showing() === 'dark' ? 'light' : 'dark';
     // picking what the system shows anyway goes back to following the system
     const pinned = next === (system.matches ? 'dark' : 'light') ? undefined : next;
-    if (document.startViewTransition) document.startViewTransition(() => pick(pinned));
+    // fades where the browser can, and shrugs if it gives up halfway
+    if (document.startViewTransition)
+      document.startViewTransition(() => pick(pinned)).ready.catch(() => {});
     else pick(pinned);
   }
 
