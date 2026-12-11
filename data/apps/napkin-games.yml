@@ -1,0 +1,26 @@
+title: Napkin Games
+category: other
+tagline: Battleships and Dots and Boxes, on one phone, across phones or against the computer
+about: >-
+  The games you'd normally play on the back of a napkin, in a web app that works on any phone. Play
+  the computer, pass one phone between you, or send a friend a link and play across two phones.
+  It's Battleships and Dots and Boxes so far, with the house rules you grew up with, and there's no
+  account to make and no ads.
+features:
+  - Three levels of computer to play against
+  - Battleships rules from the Hasbro fleet to Morskoy Boy, or mix your own
+  - Dots and Boxes for 2 to 4 players, on boards from 2 by 2 up to 6 by 6
+  - Join a friend's game with a link, a QR code or a five letter code
+  - Works offline, and installs as an app
+tags:
+  - Realtime
+site: https://napkin.peng.ly
+screenshots:
+  - path: /
+    alt: The home screen, with a napkin of doodled games above the Battleships tile
+  - path: /battleships
+    alt: Placing a fleet on the 10 by 10 grid, before a game of Battleships against the computer
+    click: footer .button.primary
+  - path: /dots-and-boxes
+    alt: A fresh 4 by 4 board of Dots and Boxes against the computer, with the scores up top
+    click: footer .button.primary

@@ -82,6 +82,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="fediverse:creator" content={site.fediverse} />
   <link rel="me" href={site.mastodon} />
+  <link rel="alternate" type="application/rss+xml" title={site.name} href={site.feed} />
 </svelte:head>
 
 <JsonLd data={graph} />

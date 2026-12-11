@@ -1,8 +1,5 @@
 <script lang="ts">
   import { site } from '#lib/site.ts';
-  import type { Category } from '#lib/types.ts';
-
-  let { categories }: { categories: Category[] } = $props();
 
   // built, not served, so this is the year of the last build
   const year = new Date().getFullYear();
@@ -19,11 +16,8 @@
     {year}
   </small>
 
-  <nav aria-label="Categories">
+  <nav aria-label="Site">
     <ul>
-      {#each categories as { slug, nav } (slug)}
-        <li><a href="/{slug}">{nav}</a></li>
-      {/each}
       <li><a href="/all">All apps</a></li>
       <li><a href="/tags">Tags</a></li>
       <li><a href="/api">API</a></li>

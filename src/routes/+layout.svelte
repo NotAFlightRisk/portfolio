@@ -51,7 +51,7 @@
   {@render children()}
 </main>
 
-<Footer categories={data.categories} />
+<Footer />
 
 <style>
   .skip {

@@ -33,6 +33,11 @@
   nav: Self-hosted
   icon: server-2
   description: Tools to make running your own server a bit easier
+  apps:
+    - portainer-templates-extras
+    - peng-top
+    - patchcall
+    - statusquo
 
 - slug: mini-tools
   schema: UtilitiesApplication

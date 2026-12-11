@@ -8,6 +8,7 @@
   import Shot from '#lib/components/Shot.svelte';
   import { absolute } from '#lib/site.ts';
   import Arrow from '~icons/tabler/arrow-right';
+  import World from '~icons/tabler/world';
 
   let { data } = $props();
 
@@ -30,16 +31,11 @@
 
 <section class="intro">
   <h1>Portfolio</h1>
-  <div class="blurb">
-    <p>
-      I build free and open source apps that make hidden information easier to find, explore and
-      understand.
-    </p>
-    <a class="button raised" href="/all">
-      View all ({data.all.length})<span class="visually-hidden"> apps</span>
-      <Arrow aria-hidden="true" />
-    </a>
-  </div>
+  <p class="blurb">
+    I build open source apps that make hidden information easier to find, explore and understand.
+    Everything is free, self-hostable and privacy-respecting with no ads or tracking.
+    <a href="/all">View all ({data.all.length})<span class="visually-hidden"> apps</span></a>
+  </p>
 </section>
 
 <div class="featured panel">
@@ -89,6 +85,23 @@
   </section>
 {/each}
 
+<section class="shelf">
+  <div class="heading">
+    <span class="icon"><World aria-hidden="true" /></span>
+    <h2>Personal websites</h2>
+    <p>My own sites, this one included</p>
+  </div>
+  <ul class="websites">
+    {#each data.websites as { title, url, tagline } (url)}
+      <li class="website panel">
+        <h3><a href={url}>{title}</a></h3>
+        <p class="host">{new URL(url).host}</p>
+        <p>{tagline}</p>
+      </li>
+    {/each}
+  </ul>
+</section>
+
 <style>
   .intro {
     display: grid;
@@ -108,14 +121,14 @@
   }
 
   .blurb {
-    display: grid;
-    justify-items: start;
-    gap: var(--space-s);
+    max-width: var(--measure);
+    color: var(--text-muted);
+    font-size: var(--text-large);
 
-    & p {
-      max-width: var(--measure);
-      color: var(--text-muted);
-      font-size: var(--text-large);
+    & a {
+      color: var(--link);
+      font-weight: var(--weight-strong);
+      white-space: nowrap;
     }
   }
 
@@ -236,6 +249,73 @@
       max-width: var(--measure);
       color: var(--text-muted);
     }
+  }
+
+  .websites {
+    display: grid;
+    gap: var(--space-m);
+
+    @media (width >= 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .website {
+    position: relative;
+    display: grid;
+    align-content: start;
+    gap: var(--space-2xs);
+    padding: var(--space-m);
+    transition: box-shadow var(--settle) var(--ease);
+
+    @media (hover: hover) {
+      &:hover {
+        box-shadow:
+          var(--lift-shadow),
+          0 0 0 1px var(--border);
+
+        & a {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    &:focus-within {
+      outline: var(--outline);
+      outline-offset: var(--outline-offset);
+    }
+
+    & h3 {
+      font-size: var(--text-h3);
+    }
+
+    & a {
+      text-decoration: none;
+
+      /* the whole card's the link, same as the app cards */
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+      }
+
+      &:focus-visible {
+        outline: none;
+      }
+    }
+
+    & p {
+      color: var(--text-muted);
+      font-size: var(--text-small);
+    }
+  }
+
+  .host {
+    font-weight: var(--weight-strong);
   }
 
   .icon {

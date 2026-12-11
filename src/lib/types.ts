@@ -13,6 +13,8 @@ export type Category = {
   apps?: string[];
 };
 
+export type Website = { title: string; url: string; tagline: string };
+
 export type Stats = {
   stars: number;
   language?: string;

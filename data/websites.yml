@@ -1,0 +1,15 @@
+- title: Blog
+  url: https://blog.peng.ly
+  tagline: Thoughts, research and analysis about the current state of tech and open source
+
+- title: Security research
+  url: https://security.peng.ly
+  tagline: Published security advisories for (now patched) issues that I've found, researched and reported
+
+- title: Homepage
+  url: https://peng.ly
+  tagline: Just my personal homepage
+
+- title: Portfolio
+  url: https://portfolio.peng.ly
+  tagline: You're looking at it! My personal app portfolio for things I've built

@@ -1,8 +1,9 @@
 import { existsSync } from 'node:fs';
 import { parse } from 'yaml';
 import categoryList from '../../../data/categories.yml?raw';
+import websiteList from '../../../data/websites.yml?raw';
 import { shotSizes, site, tagSlug } from '#lib/site.ts';
-import type { App, Category, Screenshot } from '#lib/types.ts';
+import type { App, Category, Screenshot, Website } from '#lib/types.ts';
 import { stats } from './github.ts';
 
 type Shot = { alt: string; path?: string };
@@ -22,6 +23,8 @@ const files = import.meta.glob<string>('/data/apps/*.yml', {
 });
 
 export const categories: Category[] = parse(categoryList);
+
+export const websites: Website[] = parse(websiteList);
 
 const onDisk = (path: string) => existsSync(`static${path}-${shotSizes.large}.webp`);
 
