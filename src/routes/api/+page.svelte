@@ -1,6 +1,6 @@
 <script lang="ts">
   import Command from '#lib/components/Command.svelte';
-  import { absolute } from '#lib/site.ts';
+  import { absolute, site } from '#lib/site.ts';
 
   let { data } = $props();
 
@@ -47,6 +47,14 @@
   <h2>What an app looks like</h2>
   <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
   <pre class="panel" tabindex="0"><code>{JSON.stringify(data.example, null, 2)}</code></pre>
+</section>
+
+<section>
+  <h2>RSS</h2>
+  <p class="muted">
+    Rather hear about new apps in a feed reader? There's an
+    <a href={site.feed} data-sveltekit-reload>RSS feed</a> of them too, newest first.
+  </p>
 </section>
 
 <style>

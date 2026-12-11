@@ -62,7 +62,7 @@
   </search>
   <p role="status">
     {shown.length === data.apps.length
-      ? `Every app I've built, all ${shown.length} of them.`
+      ? `I've built and maintain ${shown.length} little apps.`
       : `${shown.length} of ${data.apps.length} apps.`}
   </p>
 </header>

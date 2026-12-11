@@ -3,7 +3,7 @@ export const site = {
   section: 'Portfolio',
   url: 'https://portfolio.peng.ly',
   owner: 'NotAFlightRisk',
-  author: { name: 'Iain', url: 'https://peng.ly/about' },
+  author: { name: 'Peng', url: 'https://peng.ly/about' },
   home: { name: 'Peng.ly', url: 'https://peng.ly' },
   blog: 'https://blog.peng.ly',
   github: 'https://github.com/NotAFlightRisk',
@@ -11,6 +11,7 @@ export const site = {
   bluesky: 'https://bsky.app/profile/peng.ly',
   fediverse: '@NotAFlightRisk@mastodon.social',
   repo: 'https://github.com/NotAFlightRisk/portfolio',
+  feed: '/rss.xml',
   description:
     'Free and open source apps that make hidden information easier to find, explore and understand',
   color: '#febc20'
