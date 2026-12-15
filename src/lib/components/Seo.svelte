@@ -34,7 +34,7 @@
         '@id': ids.author,
         name: site.author.name,
         url: site.author.url,
-        sameAs: [site.github, site.mastodon, site.bluesky, site.home.url]
+        sameAs: [site.github, site.mastodon, site.bluesky, site.dev, site.home.url]
       },
       {
         '@type': 'WebPage',
