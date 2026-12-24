@@ -1,1 +1,5 @@
 /other/statusquo  /self-hosted/statusquo  301
+/self-hosted/portainer-templates-extras  /self-hosted/selfhosted-templates  301
+/api/apps/portainer-templates-extras.json  /api/apps/selfhosted-templates.json  301
+/logos/portainer-templates-extras.svg  /logos/selfhosted-templates.svg  301
+/screenshots/portainer-templates-extras/*  /screenshots/selfhosted-templates/:splat  301

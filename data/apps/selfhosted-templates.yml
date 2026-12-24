@@ -1,4 +1,4 @@
-title: Portainer Templates Extras
+title: Selfhosted Templates
 category: self-hosted
 tagline: Tested Portainer templates for self-hosted apps, added with one URL
 about: >-
@@ -8,17 +8,17 @@ features:
   - Apps like AFFiNE, AnythingLLM, CyberChef and copyparty
   - Each one deploys with Portainer's defaults, or just a password
   - Every template's tested, and retested every week
-  - A Compose file and a docker run command for each, if you'd rather skip Portainer
+  - A Compose file for each if you'd rather skip Portainer, and a docker run command for most
   - Ask for an app, or add one yourself
 tags:
   - Self-hosting
   - Docker
-site: https://portainer-templates-extras.peng.ly
+site: https://selfhosted-templates.peng.ly
 screenshots:
   - path: /
     alt: The landing page, with the one templates URL to paste into Portainer and a strip of app icons
   - path: /
-    alt: The grid of every app in the list, searchable and filterable by category and kind
+    alt: The grid of every app in the list, with a search box and a category filter above it
     scroll: '#apps h3'
   - path: /copyparty
     alt: The copyparty page, with its compose file ready to copy next to a short description
