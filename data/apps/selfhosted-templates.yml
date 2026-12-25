@@ -1,14 +1,16 @@
 title: Selfhosted Templates
 category: self-hosted
-tagline: Tested Portainer templates for self-hosted apps, added with one URL
+tagline: Self-hosted apps, ready to install on Portainer, Coolify, Umbrel and more
 about: >-
-  Portainer can deploy an app in a click from a template, but the big template lists leave out
-  plenty of good self-hosted apps. This fills in some of the gaps.
+  Most self-hosting platforms come with a list of apps to install, but they all leave out plenty of
+  good ones. This fills in some of the gaps. Each app only gets written once, then turned into
+  whatever 11 different platforms want.
 features:
   - Apps like AFFiNE, AnythingLLM, CyberChef and copyparty
-  - Each one deploys with Portainer's defaults, or just a password
-  - Every template's tested, and retested every week
-  - A Compose file for each if you'd rather skip Portainer, and a docker run command for most
+  - Works with Portainer, Dockhand, Arcane, Dokploy, Coolify, CapRover, TrueNAS, Runtipi, Umbrel, ZimaOS and CasaOS
+  - The most you'll have to fill in is a password, a key or an address, and some platforms do that for you
+  - Every app's tested, and started up again each week to check that it still works
+  - A Compose file for each app, if you don't use one of those platforms
   - Ask for an app, or add one yourself
 tags:
   - Self-hosting
@@ -16,10 +18,10 @@ tags:
 site: https://selfhosted-templates.peng.ly
 screenshots:
   - path: /
-    alt: The landing page, with the one templates URL to paste into Portainer and a strip of app icons
+    alt: The landing page, with a button for each platform and the URL to paste into the one you pick
   - path: /
     alt: The grid of every app in the list, with a search box and a category filter above it
     scroll: '#apps h3'
-  - path: /copyparty
-    alt: The copyparty page, with its compose file ready to copy next to a short description
-    click: '#install-compose-tab'
+  - path: /etherpad
+    alt: The Etherpad page with Coolify picked, and the Compose file to paste into it
+    click: label:has([value=coolify])
